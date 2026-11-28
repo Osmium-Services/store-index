@@ -184,13 +184,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-appointments",
-            "tag": "v0.8.1",
-            "commitSha": "a04291a338d0acd8f1cdf2b47e15376ee330af9a",
-            "pushedAt": "2026-11-24T12:12:57Z",
+            "tag": "v0.9.0",
+            "commitSha": "da64bf4b23a20761270f4120af0ed53085b5ddce",
+            "pushedAt": "2026-11-28T11:18:26Z",
             "manifest": {
                 "id": "osmium-appointments",
                 "name": "Osmium Appointments",
-                "version": "0.8.1",
+                "version": "0.9.0",
                 "description": "Appointment requests the business confirms or declines, for one customer at a time per person or booth (hairdressers, tanning, dentists, physios): things to book, who or what is booked, opening hours, time off, clean-up time, emails and calendar links, with hooks so a calendar service can follow along",
                 "category": "business",
                 "author": {
@@ -207,8 +207,11 @@
                 ],
                 "migrations": "migrations/",
                 "hooks": {
-                    "dashboard.widgets": [
-                        "Osmium\\Services\\OsmiumAppointments\\Models\\AppointmentDashboard::widget"
+                    "admin.status_icons": [
+                        "Osmium\\Services\\OsmiumAppointments\\Models\\AppointmentStatusIcon::icons"
+                    ],
+                    "dashboard.quick_links": [
+                        "Osmium\\Services\\OsmiumAppointments\\Models\\AppointmentDashboardLinks::quickLink"
                     ]
                 },
                 "api": {
@@ -272,13 +275,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-blog",
-            "tag": "v0.16.3",
-            "commitSha": "b88c0c31807eabba3f4cf72a7a38bb5b4f5b6eeb",
-            "pushedAt": "2026-11-24T12:13:00Z",
+            "tag": "v0.17.0",
+            "commitSha": "cac472b1b4a5ce9f68ab70b28363e9d98c431ca7",
+            "pushedAt": "2026-11-28T10:44:12Z",
             "manifest": {
                 "id": "osmium-blog",
                 "name": "Osmium Blog",
-                "version": "0.16.3",
+                "version": "0.17.0",
                 "description": "Blog posts written in admin and published as ordinary pages under /blog/, with the markup supplied by the theme",
                 "category": "content",
                 "author": {
@@ -312,6 +315,9 @@
                     ],
                     "adminbar.links": [
                         "Osmium\\Services\\Blog\\Models\\BlogAdminBar::links"
+                    ],
+                    "dashboard.quick_links": [
+                        "Osmium\\Services\\Blog\\Models\\BlogDashboardLinks::quickLink"
                     ]
                 },
                 "admin": {
@@ -1656,13 +1662,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-hire",
-            "tag": "v0.3.1",
-            "commitSha": "b0692433584dbe4f4bbb2cd3fff79cefe45668e8",
-            "pushedAt": "2026-11-24T12:13:17Z",
+            "tag": "v0.4.0",
+            "commitSha": "bab701c459590dc31996a3c8cb2c9bc698b609c8",
+            "pushedAt": "2026-11-28T11:18:31Z",
             "manifest": {
                 "id": "osmium-hire",
                 "name": "Osmium Hire",
-                "version": "0.3.1",
+                "version": "0.4.0",
                 "description": "Equipment hire for whole days: groups of individual items (a 3 tonne digger, a van), turnaround days after each hire, out-of-service dates, request-and-confirm with collection and return details, a per-item planner, emails and calendar links, with hooks so other services can follow along",
                 "category": "business",
                 "author": {
@@ -1679,8 +1685,11 @@
                 ],
                 "migrations": "migrations/",
                 "hooks": {
-                    "dashboard.widgets": [
-                        "Osmium\\Services\\OsmiumHire\\Models\\HireDashboard::widget"
+                    "admin.status_icons": [
+                        "Osmium\\Services\\OsmiumHire\\Models\\HireStatusIcon::icons"
+                    ],
+                    "dashboard.quick_links": [
+                        "Osmium\\Services\\OsmiumHire\\Models\\HireDashboardLinks::quickLink"
                     ]
                 },
                 "api": {
@@ -1699,7 +1708,7 @@
                             {
                                 "id": "hire",
                                 "label": "Hire",
-                                "icon": "bx bx-package",
+                                "icon": "bx bx-key",
                                 "placement": "group",
                                 "group": "bookings",
                                 "order": 20,
@@ -1710,7 +1719,7 @@
                             {
                                 "id": "settings",
                                 "label": "Osmium Hire",
-                                "icon": "bx bx-package",
+                                "icon": "bx bx-key",
                                 "route": "admin/settings/hire",
                                 "activePattern": "admin/settings/hire",
                                 "role": "admin"
@@ -2785,13 +2794,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-reservations",
-            "tag": "v0.6.1",
-            "commitSha": "84732375c551541ed59c2ab08325b8d773c92439",
-            "pushedAt": "2026-11-24T12:13:23Z",
+            "tag": "v0.7.1",
+            "commitSha": "271a6dd5fa083ebab92969021822569efd4470df",
+            "pushedAt": "2026-11-28T11:24:37Z",
             "manifest": {
                 "id": "osmium-reservations",
                 "name": "Osmium Reservations",
-                "version": "0.6.1",
+                "version": "0.7.1",
                 "description": "Table reservation requests the restaurant confirms or declines: tables with seats, party size, opening hours with a break between lunch and dinner, a hidden dining time and turnaround, a Live schedule, drag a booking to another table or time (with an email/text prompt), an Arrived step that locks the table, optional automatic answers that book a free table at once and email the nearest free times when full, emails and calendar links, with hooks so a calendar service can follow along",
                 "category": "business",
                 "author": {
@@ -2808,8 +2817,11 @@
                 ],
                 "migrations": "migrations/",
                 "hooks": {
-                    "dashboard.widgets": [
-                        "Osmium\\Services\\OsmiumReservations\\Models\\ReservationDashboard::widget"
+                    "admin.status_icons": [
+                        "Osmium\\Services\\OsmiumReservations\\Models\\ReservationStatusIcon::icons"
+                    ],
+                    "dashboard.quick_links": [
+                        "Osmium\\Services\\OsmiumReservations\\Models\\ReservationDashboardLinks::quickLink"
                     ]
                 },
                 "api": {
@@ -4644,13 +4656,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-trade-ordering",
-            "tag": "v0.12.1",
-            "commitSha": "3f54e52a230570b2bf7a2bb81f8def68a4950ad0",
-            "pushedAt": "2026-11-24T12:14:02Z",
+            "tag": "v0.13.0",
+            "commitSha": "1c8a19e3bcbb3d04b58df06039cfc0f7810fb57e",
+            "pushedAt": "2026-11-28T11:18:42Z",
             "manifest": {
                 "id": "osmium-trade-ordering",
                 "name": "Trade Ordering",
-                "version": "0.12.1",
+                "version": "0.13.0",
                 "description": "Trade pricing and ordering for trade customers: a discount and payment terms per customer, brands excluded from the discount, and trade orders. Builds on Trade Accounts and the shop.",
                 "category": "business",
                 "author": {
@@ -4907,13 +4919,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-vehicles",
-            "tag": "v0.6.0",
-            "commitSha": "bbfa0bbb2c7ca1ee567372d55b75b493c0e759cc",
-            "pushedAt": "2026-11-27T16:47:48Z",
+            "tag": "v0.7.0",
+            "commitSha": "01e834968ac2ec7b643fc7efbd39812c499f2950",
+            "pushedAt": "2026-11-28T10:38:12Z",
             "manifest": {
                 "id": "osmium-vehicles",
                 "name": "Osmium Vehicles",
-                "version": "0.6.0",
+                "version": "0.7.0",
                 "description": "Vehicles for sale (cars, caravans, motorhomes, vans) managed in admin and published as ordinary pages, with photo galleries, features and custom specs and the markup supplied by the theme",
                 "category": "content",
                 "author": {
@@ -4944,6 +4956,9 @@
                     ],
                     "adminbar.links": [
                         "Osmium\\Services\\Vehicles\\Models\\VehicleAdminBar::links"
+                    ],
+                    "dashboard.quick_links": [
+                        "Osmium\\Services\\Vehicles\\Models\\VehicleDashboardLinks::quickLink"
                     ],
                     "mcp.tools": [
                         "Osmium\\Services\\Vehicles\\Models\\VehiclesMcp::tools",
