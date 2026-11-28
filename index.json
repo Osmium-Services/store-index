@@ -4,13 +4,13 @@
     "services": [
         {
             "repo": "Osmium-Services/osmium-aio-audit",
-            "tag": "v0.3.2",
-            "commitSha": "0afc738ea60da42fd4a0549512984c27573d129c",
-            "pushedAt": "2026-11-24T12:12:18Z",
+            "tag": "v0.3.3",
+            "commitSha": "75880b1c973150e0dde9f355f862ad6e86126b6b",
+            "pushedAt": "2026-11-28T12:35:00Z",
             "manifest": {
                 "id": "osmium-aio-audit",
                 "name": "Osmium AIO Audit",
-                "version": "0.3.2",
+                "version": "0.3.3",
                 "description": "Audits on demand how well AI answer engines can find and cite the site (blocked AI crawlers, missing organisation and structured data) and lists the fixes in priority order, with a score you can track between runs",
                 "category": "marketing-analytics",
                 "author": {
@@ -79,7 +79,7 @@
                     }
                 },
                 "setup": {
-                    "postInstallNote": "Open Service Settings > AIO Audit and press Run audit. It fetches the site's own pages (from this server, marked so they never count in visitor stats or the redirect log), checks how well AI answer engines can find and cite them and lists the fixes from Critical down to Low. Download report on a finished audit saves it as a Markdown file you can hand to an assistant. Past runs and what changed since the last one are under Runs; page limit, delay and crawl address are under Settings. It audits on demand only."
+                    "postInstallNote": "Open Services > AIO Audit and press Run audit. It fetches the site's own pages (from this server, marked so they never count in visitor stats or the redirect log), checks how well AI answer engines can find and cite them and lists the fixes from Critical down to Low. Download report on a finished audit saves it as a Markdown file you can hand to an assistant. Past runs and what changed since the last one are under Runs; page limit, delay and crawl address are under Settings. It audits on demand only."
                 }
             }
         },
@@ -604,13 +604,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-cloudflare",
-            "tag": "v0.3.2",
-            "commitSha": "dcc10ddf2496a3ae52d6faef4be53257eea3784b",
-            "pushedAt": "2026-11-24T12:42:06Z",
+            "tag": "v0.3.3",
+            "commitSha": "7116067960b6f2068fffe9589957d10380b0611e",
+            "pushedAt": "2026-11-28T12:35:08Z",
             "manifest": {
                 "id": "osmium-cloudflare",
                 "name": "Osmium Cloudflare",
-                "version": "0.3.2",
+                "version": "0.3.3",
                 "description": "Clears the Cloudflare cache for you: automatically after every admin or assistant change, from a button, from a deploy script, and from the assistant (MCP). Also toggles development mode",
                 "category": "performance",
                 "website": "https://www.cloudflare.com",
@@ -664,7 +664,7 @@
                     }
                 },
                 "setup": {
-                    "postInstallNote": "Open Service Settings > Cloudflare and enter an API token with the Cache Purge permission, the zone ID and the site's hostnames, then press Test connection. After that every change saved in the admin or by an assistant clears the cache for the site's hostnames (at most 4 times a minute). The token is kept only in this site's config file. Deploy scripts can run: php app/services/osmium-cloudflare/cloudflare.php purge"
+                    "postInstallNote": "Open Services > Cloudflare and enter an API token with the Cache Purge permission, the zone ID and the site's hostnames, then press Test connection. After that every change saved in the admin or by an assistant clears the cache for the site's hostnames (at most 4 times a minute). The token is kept only in this site's config file. Deploy scripts can run: php app/services/osmium-cloudflare/cloudflare.php purge"
                 }
             }
         },
@@ -1753,13 +1753,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-indexnow",
-            "tag": "v0.4.3",
-            "commitSha": "d95425febf405517753744aa22b2720e3cbdb902",
-            "pushedAt": "2026-11-24T12:45:12Z",
+            "tag": "v0.4.4",
+            "commitSha": "d3b7b66216f75e2921cbcd2737e5f75621aeeed0",
+            "pushedAt": "2026-11-28T12:35:22Z",
             "manifest": {
                 "id": "osmium-indexnow",
                 "name": "Osmium IndexNow",
-                "version": "0.4.3",
+                "version": "0.4.4",
                 "description": "Tells Bing, Yandex and other IndexNow search engines the moment a page is created, edited or deleted, instead of waiting for them to re-crawl; Google does not use IndexNow",
                 "category": "marketing-analytics",
                 "website": "https://www.indexnow.org",
@@ -1813,7 +1813,7 @@
                     }
                 },
                 "setup": {
-                    "postInstallNote": "Off by default. Open Service Settings > IndexNow and press Turn on: on the live site that makes the key, writes its file to the web root and sends every page once. After that, pages saved in the admin (including Blog and Shop pages) are sent automatically. Nothing is sent from dev or staging. Google ignores IndexNow."
+                    "postInstallNote": "Off by default. Open Services > IndexNow and press Turn on: on the live site that makes the key, writes its file to the web root and sends every page once. After that, pages saved in the admin (including Blog and Shop pages) are sent automatically. Nothing is sent from dev or staging. Google ignores IndexNow."
                 }
             }
         },
@@ -3285,13 +3285,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-seo-audit",
-            "tag": "v0.7.2",
-            "commitSha": "748346f2b671acd1f0e54b8569c89fb254bdd188",
-            "pushedAt": "2026-11-24T12:13:33Z",
+            "tag": "v0.7.3",
+            "commitSha": "418c49d7bd00132a8a3e2ca3999c6f613ea9fc27",
+            "pushedAt": "2026-11-28T12:35:17Z",
             "manifest": {
                 "id": "osmium-seo-audit",
                 "name": "Osmium SEO Audit",
-                "version": "0.7.2",
+                "version": "0.7.3",
                 "description": "Audits the whole site on demand for SEO problems and lists the fixes in priority order, with a score you can track between runs",
                 "category": "marketing-analytics",
                 "author": {
@@ -3360,7 +3360,7 @@
                     }
                 },
                 "setup": {
-                    "postInstallNote": "Open Service Settings > SEO Audit and press Run audit. It fetches the site's own pages (from this server, marked so they never count in visitor stats or the redirect log), checks them and lists the fixes from Critical down to Low. Download report on a finished audit saves it as a Markdown file you can hand to an assistant to suggest fixes. Past runs and what changed since the last one are under Runs, and page limit, delay and the length thresholds are under Settings. It audits on demand only."
+                    "postInstallNote": "Open Services > SEO Audit and press Run audit. It fetches the site's own pages (from this server, marked so they never count in visitor stats or the redirect log), checks them and lists the fixes from Critical down to Low. Download report on a finished audit saves it as a Markdown file you can hand to an assistant to suggest fixes. Past runs and what changed since the last one are under Runs, and page limit, delay and the length thresholds are under Settings. It audits on demand only."
                 }
             }
         },
