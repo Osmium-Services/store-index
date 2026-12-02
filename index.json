@@ -2010,6 +2010,67 @@
             }
         },
         {
+            "repo": "Osmium-Services/osmium-mailchimp",
+            "tag": "v1.0.0",
+            "commitSha": "60e47258568beb96062bfa5ab579174644d20b26",
+            "pushedAt": "2026-12-02T15:54:10Z",
+            "manifest": {
+                "id": "mailchimp",
+                "name": "Mailchimp",
+                "version": "1.0.0",
+                "description": "Add newsletter signups from your site to a Mailchimp audience.",
+                "category": "email",
+                "website": "https://mailchimp.com",
+                "account": {
+                    "required": "free",
+                    "note": "Free plan available; paid plans for larger audiences."
+                },
+                "author": {
+                    "name": "Gavin Cox"
+                },
+                "license": "proprietary",
+                "requires": {
+                    "osmium": ">=1.0.0",
+                    "php": ">=8.1",
+                    "services": []
+                },
+                "autoload": [
+                    "models"
+                ],
+                "admin": {
+                    "menu": {
+                        "section": "Content",
+                        "items": [
+                            {
+                                "id": "mailchimp",
+                                "label": "Mailchimp",
+                                "icon": "bx bx-envelope",
+                                "route": "admin/settings/mailchimp",
+                                "activePattern": "admin/settings/mailchimp",
+                                "role": null
+                            }
+                        ]
+                    },
+                    "routes": {
+                        "admin/settings/mailchimp": {
+                            "controller": "controllers/MailchimpController.php",
+                            "class": "Osmium\\Services\\Mailchimp\\Controllers\\MailchimpController",
+                            "method": "index",
+                            "title": "Mailchimp"
+                        }
+                    }
+                },
+                "api": {
+                    "routes": {
+                        "api/mailchimp-newsletter": "controllers/newsletter.php"
+                    }
+                },
+                "setup": {
+                    "postInstallNote": "On the Mailchimp settings page enter an API key and the Audience ID, then switch signups on. Point the theme form (fields email, optional name, consent, token and the zip honeypot) at /api/mailchimp-newsletter/. The visitor returns with ?newsletter=subscribed, confirm, invalid, no_consent or failed. The consent field and the site bot protection check are required unless switched off in the settings; a form that keeps bot protection on must also show the form.widget output."
+                }
+            }
+        },
+        {
             "repo": "Osmium-Services/osmium-mailgun",
             "tag": "v1.1.7",
             "commitSha": "54948a26baa752915ce8a35d3dca7a1e8fb8e232",
