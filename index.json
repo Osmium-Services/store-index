@@ -183,6 +183,87 @@
             }
         },
         {
+            "repo": "Osmium-Services/osmium-announcements",
+            "tag": "v0.3.0",
+            "commitSha": "b9520062577d06bb083b3d35b4a4e0913ebbc7e5",
+            "pushedAt": "2026-12-04T13:23:51Z",
+            "manifest": {
+                "id": "osmium-announcements",
+                "name": "Osmium Announcements",
+                "version": "0.3.0",
+                "description": "Announcements such as holiday closing times: formatted text with an optional picture and button, shown between the dates you set",
+                "category": "content",
+                "author": {
+                    "name": "Gavin Cox"
+                },
+                "license": "proprietary",
+                "requires": {
+                    "osmium": ">=2.4.0",
+                    "php": ">=8.1",
+                    "services": []
+                },
+                "autoload": [
+                    "models"
+                ],
+                "migrations": "migrations/",
+                "hooks": {
+                    "adminbar.context": [
+                        "Osmium\\Services\\OsmiumAnnouncements\\Models\\AnnouncementAdminBar::context"
+                    ],
+                    "adminbar.links": [
+                        "Osmium\\Services\\OsmiumAnnouncements\\Models\\AnnouncementAdminBar::links"
+                    ]
+                },
+                "admin": {
+                    "menu": {
+                        "section": "Content",
+                        "items": [
+                            {
+                                "id": "osmium-announcements",
+                                "label": "Announcements",
+                                "icon": "bx bx-notification",
+                                "route": "admin/announcements",
+                                "activePattern": "admin/announcements*",
+                                "color": "#17a2b8",
+                                "placement": "group",
+                                "group": "content",
+                                "order": 25,
+                                "role": null
+                            }
+                        ]
+                    },
+                    "routes": {
+                        "admin/announcements": {
+                            "controller": "controllers/AnnouncementsController.php",
+                            "class": "Osmium\\Services\\OsmiumAnnouncements\\Controllers\\AnnouncementsController",
+                            "method": "index",
+                            "title": "Osmium Announcements"
+                        },
+                        "admin/announcements/add": {
+                            "controller": "controllers/AnnouncementsController.php",
+                            "class": "Osmium\\Services\\OsmiumAnnouncements\\Controllers\\AnnouncementsController",
+                            "method": "add",
+                            "title": "New Announcement"
+                        },
+                        "admin/announcements/edit": {
+                            "controller": "controllers/AnnouncementsController.php",
+                            "class": "Osmium\\Services\\OsmiumAnnouncements\\Controllers\\AnnouncementsController",
+                            "method": "edit",
+                            "title": "Edit Announcement"
+                        },
+                        "admin/announcements/action": {
+                            "controller": "controllers/AnnouncementsController.php",
+                            "class": "Osmium\\Services\\OsmiumAnnouncements\\Controllers\\AnnouncementsController",
+                            "method": "action"
+                        }
+                    }
+                },
+                "setup": {
+                    "postInstallNote": "Add announcements on Content > Announcements. The service ships no markup: a theme controller reads the one to show with (new \\Osmium\\Services\\OsmiumAnnouncements\\Models\\Announcements($this->osmium->dataSource))->current() (null when there is none). It has title, body (safe HTML), image (for imagePath()), buttonText and url (the last three may be null). When none is live a signed-in admin gets the next scheduled one, with previewFrom set to its start date. Uploaded pictures are saved in assets/images/announcements/."
+                }
+            }
+        },
+        {
             "repo": "Osmium-Services/osmium-appointments",
             "tag": "v0.9.0",
             "commitSha": "da64bf4b23a20761270f4120af0ed53085b5ddce",
