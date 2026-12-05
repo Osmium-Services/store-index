@@ -2951,6 +2951,61 @@
             }
         },
         {
+            "repo": "Osmium-Services/osmium-remote-updates",
+            "tag": "v0.1.0",
+            "commitSha": "6bd2b6cbb48c1f3529b879bb9b64a07ce5cca9b0",
+            "pushedAt": "2026-12-05T16:02:49Z",
+            "manifest": {
+                "id": "osmium-remote-updates",
+                "name": "Osmium Remote Updates",
+                "version": "0.1.0",
+                "description": "Lets an AI assistant connected over MCP update this site's installed services to their latest Store release, once the site admin activates it",
+                "category": "developer",
+                "author": {
+                    "name": "Gavin Cox"
+                },
+                "license": "proprietary",
+                "requires": {
+                    "osmium": ">=2.9.0",
+                    "php": ">=8.1"
+                },
+                "autoload": [
+                    "models"
+                ],
+                "hooks": {
+                    "mcp.tools": [
+                        "Osmium\\Services\\RemoteUpdates\\Models\\RemoteUpdatesMcp::tools"
+                    ]
+                },
+                "admin": {
+                    "menu": {
+                        "items": [
+                            {
+                                "id": "remote-updates",
+                                "label": "Remote Updates",
+                                "icon": "bx bx-cloud-download",
+                                "color": "#6f42c1",
+                                "route": "admin/remote-updates",
+                                "activePattern": "admin/remote-updates*",
+                                "role": "admin"
+                            }
+                        ]
+                    },
+                    "routes": {
+                        "admin/remote-updates": {
+                            "controller": "controllers/RemoteUpdatesController.php",
+                            "class": "Osmium\\Services\\RemoteUpdates\\Controllers\\RemoteUpdatesController",
+                            "method": "index",
+                            "title": "Remote Updates"
+                        }
+                    }
+                },
+                "setup": {
+                    "postInstallNote": "Inactive until the site admin opens Services > Remote Updates and presses Activate. It also needs MCP changes switched on for this site, and an app that the site admin approved with permission to make changes."
+                }
+            }
+        },
+        {
             "repo": "Osmium-Services/osmium-resend",
             "tag": "v1.1.7",
             "commitSha": "6b1e28b59c5aee729fd10785eb36e6f41bce6ee2",
@@ -3585,13 +3640,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-shop",
-            "tag": "v0.56.8",
-            "commitSha": "ab739eaae7a3dd57531b0e9974a639b258892ee0",
-            "pushedAt": "2026-12-05T13:00:04Z",
+            "tag": "v0.57.1",
+            "commitSha": "f6eb172364b087a3f4937c29fdf349039bc08082",
+            "pushedAt": "2026-12-05T15:45:43Z",
             "manifest": {
                 "id": "osmium-shop",
                 "name": "Osmium Shop",
-                "version": "0.56.8",
+                "version": "0.57.1",
                 "description": "The shop: catalogue, baskets, checkout, orders, discounts and the admin screens that run them",
                 "category": "shop",
                 "author": {
