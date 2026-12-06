@@ -2952,13 +2952,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-remote-updates",
-            "tag": "v0.1.0",
-            "commitSha": "6bd2b6cbb48c1f3529b879bb9b64a07ce5cca9b0",
-            "pushedAt": "2026-12-05T16:02:49Z",
+            "tag": "v0.1.2",
+            "commitSha": "9091918ea73b985e6f26240edaa625e096bdec84",
+            "pushedAt": "2026-12-06T10:35:41Z",
             "manifest": {
                 "id": "osmium-remote-updates",
                 "name": "Osmium Remote Updates",
-                "version": "0.1.0",
+                "version": "0.1.2",
                 "description": "Lets an AI assistant connected over MCP update this site's installed services to their latest Store release, once the site admin activates it",
                 "category": "developer",
                 "author": {
@@ -2973,6 +2973,9 @@
                     "models"
                 ],
                 "hooks": {
+                    "admin.status_icons": [
+                        "Osmium\\Services\\RemoteUpdates\\Models\\RemoteUpdatesStatusIcon::icons"
+                    ],
                     "mcp.tools": [
                         "Osmium\\Services\\RemoteUpdates\\Models\\RemoteUpdatesMcp::tools"
                     ]
