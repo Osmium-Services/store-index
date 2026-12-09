@@ -85,14 +85,14 @@
         },
         {
             "repo": "Osmium-Services/osmium-analytics",
-            "tag": "v1.1.15",
-            "commitSha": "299d1fdfcbae67472a70f9b858c87f211a79b42a",
-            "pushedAt": "2026-12-05T21:42:09Z",
+            "tag": "v1.2.0",
+            "commitSha": "9bb43ae17120eed25618dd1e9f6ddbdd52b69fbb",
+            "pushedAt": "2026-12-09T13:15:56Z",
             "manifest": {
                 "id": "osmium-analytics",
                 "name": "Osmium Analytics",
-                "version": "1.1.15",
-                "description": "Cookieless, first-party visitor statistics: visits, top pages, referrers, device and country, with a retention setting",
+                "version": "1.2.0",
+                "description": "Cookieless, first-party visitor statistics: visits, top pages, referrers, device and country, with a retention setting. Counts pages served from the page cache too",
                 "category": "marketing-analytics",
                 "author": {
                     "name": "Gavin Cox"
@@ -108,12 +108,22 @@
                 ],
                 "migrations": "migrations/",
                 "hooks": {
-                    "page.viewed": [
-                        "Osmium\\Services\\OsmiumAnalytics\\Models\\Tracker::pageViewed"
-                    ],
                     "mcp.tools": [
                         "Osmium\\Services\\OsmiumAnalytics\\Models\\AnalyticsMcp::tools"
                     ]
+                },
+                "frontend": {
+                    "themeBlocks": [
+                        {
+                            "hook": "body-end",
+                            "file": "theme/beacon.phtml"
+                        }
+                    ]
+                },
+                "api": {
+                    "routes": {
+                        "api/analytics-hit": "controllers/hit.php"
+                    }
                 },
                 "admin": {
                     "menu": {
