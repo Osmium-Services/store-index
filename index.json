@@ -3239,13 +3239,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-reviews",
-            "tag": "v0.8.4",
-            "commitSha": "8e69115e21a0cf97b599b60b3edc6c1aaa101038",
-            "pushedAt": "2026-12-05T21:42:41Z",
+            "tag": "v0.8.5",
+            "commitSha": "b75e910164eb1024a539513b8f340ffeda7b8525",
+            "pushedAt": "2026-12-09T11:12:29Z",
             "manifest": {
                 "id": "osmium-reviews",
                 "name": "Osmium Reviews",
-                "version": "0.8.4",
+                "version": "0.8.5",
                 "description": "Customer product reviews: a submit endpoint with spam protection, moderation in admin, and review data for the product page",
                 "category": "shop",
                 "author": {
