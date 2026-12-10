@@ -761,13 +761,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-cookie-consent",
-            "tag": "v1.1.13",
-            "commitSha": "f7abefaab18fe6fcf500167f7deaaac3010603aa",
-            "pushedAt": "2026-12-07T15:56:13Z",
+            "tag": "v1.1.14",
+            "commitSha": "57b66fc96ff42d317f608c57a2925f3ecee481e7",
+            "pushedAt": "2026-12-10T11:20:19Z",
             "manifest": {
                 "id": "cookie-consent",
                 "name": "Osmium Cookie Consent",
-                "version": "1.1.13",
+                "version": "1.1.14",
                 "description": "GDPR-style cookie consent banner and status ribbon, production-only, with an admin-editable cookie name/privacy URL/colors/copy",
                 "category": "security-privacy",
                 "author": {
