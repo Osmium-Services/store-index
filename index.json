@@ -4674,6 +4674,59 @@
             }
         },
         {
+            "repo": "Osmium-Services/osmium-system-designs",
+            "tag": "v0.1.0",
+            "commitSha": "c50cd6b727d54933f2a0e21c8b82bf2b220f48fb",
+            "pushedAt": "2026-12-10T20:01:50Z",
+            "manifest": {
+                "id": "osmium-system-designs",
+                "name": "Osmium System Designs",
+                "version": "0.1.0",
+                "description": "Lists the system designs a site's planner has saved, each with its PDF report, under a System Designs item at the top of the admin sidebar",
+                "category": "content",
+                "author": {
+                    "name": "Gavin Cox"
+                },
+                "license": "proprietary",
+                "requires": {
+                    "osmium": ">=1.0.0",
+                    "php": ">=8.1"
+                },
+                "autoload": [
+                    "models"
+                ],
+                "admin": {
+                    "menu": {
+                        "section": "Content",
+                        "items": [
+                            {
+                                "id": "system-designs",
+                                "label": "System Designs",
+                                "icon": "bx bx-ruler",
+                                "color": "#ff6600",
+                                "placement": "top",
+                                "order": 101,
+                                "route": "admin/system-designs",
+                                "activePattern": "admin/system-designs*",
+                                "role": null
+                            }
+                        ]
+                    },
+                    "routes": {
+                        "admin/system-designs": {
+                            "controller": "controllers/SystemDesignsController.php",
+                            "class": "Osmium\\Services\\SystemDesigns\\Controllers\\SystemDesignsController",
+                            "method": "index",
+                            "title": "System Designs"
+                        }
+                    }
+                },
+                "setup": {
+                    "postInstallNote": "This service only lists designs: it does not create the system_designs table, the planner or the PDF reports. Those belong to the site. Without that table the page shows a notice and nothing else."
+                }
+            }
+        },
+        {
             "repo": "Osmium-Services/osmium-trade-accounts",
             "tag": "v0.13.4",
             "commitSha": "81099a09c3a4cf23f693db35783b96d1e640c471",
