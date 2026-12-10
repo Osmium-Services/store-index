@@ -4675,13 +4675,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-system-designs",
-            "tag": "v0.1.0",
-            "commitSha": "c50cd6b727d54933f2a0e21c8b82bf2b220f48fb",
-            "pushedAt": "2026-12-10T20:01:50Z",
+            "tag": "v0.1.1",
+            "commitSha": "b1c5516c99bc60c67e08bd0b51bc52de2fb93487",
+            "pushedAt": "2026-12-10T20:14:27Z",
             "manifest": {
                 "id": "osmium-system-designs",
                 "name": "Osmium System Designs",
-                "version": "0.1.0",
+                "version": "0.1.1",
                 "description": "Lists the system designs a site's planner has saved, each with its PDF report, under a System Designs item at the top of the admin sidebar",
                 "category": "content",
                 "author": {
