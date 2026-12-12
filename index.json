@@ -6,7 +6,7 @@
             "repo": "Osmium-Services/osmium-aio-audit",
             "tag": "v0.3.3",
             "commitSha": "75880b1c973150e0dde9f355f862ad6e86126b6b",
-            "pushedAt": "2026-11-28T12:35:00Z",
+            "pushedAt": "2026-12-12T10:28:42Z",
             "manifest": {
                 "id": "osmium-aio-audit",
                 "name": "Osmium AIO Audit",
@@ -87,7 +87,7 @@
             "repo": "Osmium-Services/osmium-analytics",
             "tag": "v1.2.0",
             "commitSha": "9bb43ae17120eed25618dd1e9f6ddbdd52b69fbb",
-            "pushedAt": "2026-12-09T13:15:56Z",
+            "pushedAt": "2026-12-12T10:28:44Z",
             "manifest": {
                 "id": "osmium-analytics",
                 "name": "Osmium Analytics",
@@ -277,7 +277,7 @@
             "repo": "Osmium-Services/osmium-appointments",
             "tag": "v0.9.1",
             "commitSha": "c728745e6c528b212110d8940b826dfc69019a2a",
-            "pushedAt": "2026-12-05T21:42:14Z",
+            "pushedAt": "2026-12-12T10:28:46Z",
             "manifest": {
                 "id": "osmium-appointments",
                 "name": "Osmium Appointments",
@@ -368,7 +368,7 @@
             "repo": "Osmium-Services/osmium-blog",
             "tag": "v0.17.2",
             "commitSha": "06da13b1a25c4d7bac9c0e4049fcfbde7867f66e",
-            "pushedAt": "2026-12-05T21:42:17Z",
+            "pushedAt": "2026-12-12T10:28:49Z",
             "manifest": {
                 "id": "osmium-blog",
                 "name": "Osmium Blog",
@@ -697,7 +697,7 @@
             "repo": "Osmium-Services/osmium-cloudflare",
             "tag": "v0.3.3",
             "commitSha": "7116067960b6f2068fffe9589957d10380b0611e",
-            "pushedAt": "2026-11-28T12:35:08Z",
+            "pushedAt": "2026-12-12T10:28:51Z",
             "manifest": {
                 "id": "osmium-cloudflare",
                 "name": "Osmium Cloudflare",
@@ -763,7 +763,7 @@
             "repo": "Osmium-Services/osmium-cookie-consent",
             "tag": "v1.1.14",
             "commitSha": "57b66fc96ff42d317f608c57a2925f3ecee481e7",
-            "pushedAt": "2026-12-10T11:20:19Z",
+            "pushedAt": "2026-12-12T10:24:30Z",
             "manifest": {
                 "id": "cookie-consent",
                 "name": "Osmium Cookie Consent",
@@ -830,7 +830,7 @@
             "repo": "Osmium-Services/osmium-enquiries",
             "tag": "v0.2.0",
             "commitSha": "1648ea3d3c7428eff91be1fc1c98523cc22a4cad",
-            "pushedAt": "2026-12-03T19:43:51Z",
+            "pushedAt": "2026-12-12T10:28:52Z",
             "manifest": {
                 "id": "osmium-enquiries",
                 "name": "Osmium Enquiries",
@@ -907,7 +907,7 @@
             "repo": "Osmium-Services/osmium-faqs",
             "tag": "v1.10.3",
             "commitSha": "9315cab026a598fc0980abf4bdf7e0575dd9e846",
-            "pushedAt": "2026-12-05T21:42:24Z",
+            "pushedAt": "2026-12-12T10:28:54Z",
             "manifest": {
                 "id": "osmium-faqs",
                 "name": "Osmium FAQs",
@@ -1068,7 +1068,7 @@
             "repo": "Osmium-Services/osmium-freeagent",
             "tag": "v1.2.8",
             "commitSha": "f584489152ff939675cbc4d9133f2ee6ababcb9b",
-            "pushedAt": "2026-12-07T15:55:59Z",
+            "pushedAt": "2026-12-12T10:28:56Z",
             "manifest": {
                 "id": "freeagent",
                 "name": "FreeAgent",
@@ -1603,7 +1603,7 @@
             "repo": "Osmium-Services/osmium-google-merchant-center",
             "tag": "v1.2.6",
             "commitSha": "1a30b3278f37652b45c61506635c14bd656a0dad",
-            "pushedAt": "2026-11-24T12:42:17Z",
+            "pushedAt": "2026-12-12T10:24:35Z",
             "manifest": {
                 "id": "google-merchant-center",
                 "name": "Google Merchant Center",
@@ -1742,7 +1742,7 @@
             "repo": "Osmium-Services/osmium-hcaptcha",
             "tag": "v1.1.10",
             "commitSha": "227536867e9b2a0779a234c4e34805c8a16c0a69",
-            "pushedAt": "2026-12-07T15:55:48Z",
+            "pushedAt": "2026-12-12T10:28:58Z",
             "manifest": {
                 "id": "hcaptcha",
                 "name": "hCaptcha",
@@ -1923,7 +1923,7 @@
             "repo": "Osmium-Services/osmium-indexnow",
             "tag": "v0.4.6",
             "commitSha": "9103375d674b6298ae30b99cfdcc3047a9253ce3",
-            "pushedAt": "2026-12-07T15:22:55Z",
+            "pushedAt": "2026-12-12T10:29:00Z",
             "manifest": {
                 "id": "osmium-indexnow",
                 "name": "Osmium IndexNow",
@@ -1989,7 +1989,7 @@
             "repo": "Osmium-Services/osmium-lacrm",
             "tag": "v0.4.5",
             "commitSha": "79a9065380a442295e8f55e8fc5273809d0fde6b",
-            "pushedAt": "2026-11-24T12:45:15Z",
+            "pushedAt": "2026-12-12T10:29:02Z",
             "manifest": {
                 "id": "osmium-lacrm",
                 "name": "Less Annoying CRM",
@@ -2886,7 +2886,7 @@
             "repo": "Osmium-Services/osmium-recaptcha",
             "tag": "v1.1.9",
             "commitSha": "0ec398e775e5c012fc3a964d0358bec7041e9185",
-            "pushedAt": "2026-11-24T12:45:26Z",
+            "pushedAt": "2026-12-12T10:29:04Z",
             "manifest": {
                 "id": "recaptcha",
                 "name": "Google reCAPTCHA v3",
@@ -3089,7 +3089,7 @@
             "repo": "Osmium-Services/osmium-reservations",
             "tag": "v0.7.2",
             "commitSha": "84af2bec7f055e5de8bbbbb27248f65b9a2ea566",
-            "pushedAt": "2026-12-05T21:42:39Z",
+            "pushedAt": "2026-12-12T10:29:06Z",
             "manifest": {
                 "id": "osmium-reservations",
                 "name": "Osmium Reservations",
@@ -3180,7 +3180,7 @@
             "repo": "Osmium-Services/osmium-restock-leads",
             "tag": "v0.4.2",
             "commitSha": "f74f6871a5754035dd69013a1a16be3813d3477b",
-            "pushedAt": "2026-11-24T12:13:26Z",
+            "pushedAt": "2026-12-12T10:29:08Z",
             "manifest": {
                 "id": "osmium-restock-leads",
                 "name": "Osmium Restock Leads",
@@ -3251,7 +3251,7 @@
             "repo": "Osmium-Services/osmium-reviews",
             "tag": "v0.8.5",
             "commitSha": "b75e910164eb1024a539513b8f340ffeda7b8525",
-            "pushedAt": "2026-12-09T11:12:29Z",
+            "pushedAt": "2026-12-12T10:29:10Z",
             "manifest": {
                 "id": "osmium-reviews",
                 "name": "Osmium Reviews",
@@ -3580,7 +3580,7 @@
             "repo": "Osmium-Services/osmium-seo-audit",
             "tag": "v0.7.3",
             "commitSha": "418c49d7bd00132a8a3e2ca3999c6f613ea9fc27",
-            "pushedAt": "2026-11-28T12:35:17Z",
+            "pushedAt": "2026-12-12T10:29:13Z",
             "manifest": {
                 "id": "osmium-seo-audit",
                 "name": "Osmium SEO Audit",
@@ -3661,7 +3661,7 @@
             "repo": "Osmium-Services/osmium-shop",
             "tag": "v0.59.1",
             "commitSha": "fd342f739b3fb12c9b550fbc55acb9979c93f1a6",
-            "pushedAt": "2026-12-09T20:41:36Z",
+            "pushedAt": "2026-12-12T10:29:32Z",
             "manifest": {
                 "id": "osmium-shop",
                 "name": "Osmium Shop",
@@ -4467,7 +4467,7 @@
             "repo": "Osmium-Services/osmium-stock-control",
             "tag": "v0.9.6",
             "commitSha": "5fcc69e116b8c849b7f61216afeda6bc465e7517",
-            "pushedAt": "2026-12-07T15:55:43Z",
+            "pushedAt": "2026-12-12T10:29:36Z",
             "manifest": {
                 "id": "osmium-stock-control",
                 "name": "Osmium Stock Control",
@@ -4730,7 +4730,7 @@
             "repo": "Osmium-Services/osmium-trade-accounts",
             "tag": "v0.13.4",
             "commitSha": "81099a09c3a4cf23f693db35783b96d1e640c471",
-            "pushedAt": "2026-12-03T20:09:12Z",
+            "pushedAt": "2026-12-12T10:29:38Z",
             "manifest": {
                 "id": "osmium-trade-accounts",
                 "name": "Trade Accounts",
@@ -4944,7 +4944,7 @@
             "repo": "Osmium-Services/osmium-trade-lacrm",
             "tag": "v0.1.2",
             "commitSha": "9eb6fcc1bc7bb5502bade492169c264b62422907",
-            "pushedAt": "2026-11-24T12:43:05Z",
+            "pushedAt": "2026-12-12T10:29:40Z",
             "manifest": {
                 "id": "osmium-trade-lacrm",
                 "name": "Trade LACRM Sync",
@@ -5007,7 +5007,7 @@
             "repo": "Osmium-Services/osmium-trade-ordering",
             "tag": "v0.13.0",
             "commitSha": "1c8a19e3bcbb3d04b58df06039cfc0f7810fb57e",
-            "pushedAt": "2026-11-28T11:18:42Z",
+            "pushedAt": "2026-12-12T10:29:42Z",
             "manifest": {
                 "id": "osmium-trade-ordering",
                 "name": "Trade Ordering",
@@ -5131,7 +5131,7 @@
             "repo": "Osmium-Services/osmium-turnstile",
             "tag": "v1.2.11",
             "commitSha": "d3c083d2bb2e2ac2e266f578ac09d29a08680bf5",
-            "pushedAt": "2026-12-07T15:55:35Z",
+            "pushedAt": "2026-12-12T10:29:45Z",
             "manifest": {
                 "id": "turnstile",
                 "name": "Cloudflare Turnstile",
@@ -5270,7 +5270,7 @@
             "repo": "Osmium-Services/osmium-vehicles",
             "tag": "v0.7.1",
             "commitSha": "7835cee1a27f3aaf6d898e3327c93b26d1d6da8a",
-            "pushedAt": "2026-12-05T21:43:09Z",
+            "pushedAt": "2026-12-12T10:29:47Z",
             "manifest": {
                 "id": "osmium-vehicles",
                 "name": "Osmium Vehicles",
