@@ -4742,13 +4742,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-system-designs",
-            "tag": "v0.3.0",
-            "commitSha": "56f934eea235c253236666c7501015498ab00849",
-            "pushedAt": "2026-12-14T10:49:06Z",
+            "tag": "v0.4.0",
+            "commitSha": "f44d79a70b0f54d902403a1894a9a239d30c3172",
+            "pushedAt": "2026-12-14T11:03:02Z",
             "manifest": {
                 "id": "osmium-system-designs",
                 "name": "Osmium System Designs",
-                "version": "0.3.0",
+                "version": "0.4.0",
                 "description": "Lists the system designs a site's planner has saved, each with its PDF report, and starts live sessions where a customer watches a design update as the team works on it, under a System Designs item at the top of the admin sidebar",
                 "category": "content",
                 "author": {
