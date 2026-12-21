@@ -4742,14 +4742,14 @@
         },
         {
             "repo": "Osmium-Services/osmium-system-designs",
-            "tag": "v0.7.0",
-            "commitSha": "6f60d9f56ac45415adc7e5b55d744ab364c7d8b1",
-            "pushedAt": "2026-12-14T12:08:13Z",
+            "tag": "v0.8.0",
+            "commitSha": "de018e7ef09a9357df0667d17649bf13080b66d0",
+            "pushedAt": "2026-12-21T11:51:35Z",
             "manifest": {
                 "id": "osmium-system-designs",
                 "name": "Osmium System Designs",
-                "version": "0.7.0",
-                "description": "Lists the system designs a site's planner has saved, each with its PDF report, and starts live sessions where a customer watches a design update as the team works on it, under a System Designs item at the top of the admin sidebar",
+                "version": "0.8.0",
+                "description": "Lists the system designs a site's planner has saved, each with its PDF report, starts live sessions where a customer watches a design update as the team works on it, and lists the roofs the planner offers, under a System Designer group in the admin sidebar",
                 "category": "content",
                 "author": {
                     "name": "Gavin Cox"
@@ -4770,16 +4770,32 @@
                 "admin": {
                     "menu": {
                         "section": "Content",
+                        "group": {
+                            "id": "system-designer",
+                            "label": "System Designer",
+                            "icon": "bx bx-ruler",
+                            "color": "#ff6600",
+                            "order": 101
+                        },
                         "items": [
                             {
                                 "id": "system-designs",
-                                "label": "System Designs",
-                                "icon": "bx bx-ruler",
-                                "color": "#ff6600",
-                                "placement": "top",
-                                "order": 101,
+                                "label": "Submitted Designs",
+                                "placement": "group",
+                                "group": "system-designer",
+                                "order": 10,
                                 "route": "admin/system-designs",
                                 "activePattern": "admin/system-designs*",
+                                "role": null
+                            },
+                            {
+                                "id": "system-roofs",
+                                "label": "Roof Editor",
+                                "placement": "group",
+                                "group": "system-designer",
+                                "order": 20,
+                                "route": "admin/system-roofs",
+                                "activePattern": "admin/system-roofs*",
                                 "role": null
                             }
                         ]
@@ -4789,12 +4805,18 @@
                             "controller": "controllers/SystemDesignsController.php",
                             "class": "Osmium\\Services\\SystemDesigns\\Controllers\\SystemDesignsController",
                             "method": "index",
-                            "title": "System Designs"
+                            "title": "Submitted Designs"
                         },
                         "admin/system-designs/action": {
                             "controller": "controllers/SystemDesignsController.php",
                             "class": "Osmium\\Services\\SystemDesigns\\Controllers\\SystemDesignsController",
                             "method": "action"
+                        },
+                        "admin/system-roofs": {
+                            "controller": "controllers/SystemRoofsController.php",
+                            "class": "Osmium\\Services\\SystemDesigns\\Controllers\\SystemRoofsController",
+                            "method": "index",
+                            "title": "Roof Editor"
                         }
                     }
                 },
