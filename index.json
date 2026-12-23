@@ -85,13 +85,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-analytics",
-            "tag": "v1.2.0",
-            "commitSha": "9bb43ae17120eed25618dd1e9f6ddbdd52b69fbb",
-            "pushedAt": "2026-12-12T15:16:58Z",
+            "tag": "v1.3.0",
+            "commitSha": "6d599f368c6da8381f162a3aa9d343f250bfa896",
+            "pushedAt": "2026-12-23T11:27:18Z",
             "manifest": {
                 "id": "osmium-analytics",
                 "name": "Osmium Analytics",
-                "version": "1.2.0",
+                "version": "1.3.0",
                 "description": "Cookieless, first-party visitor statistics: visits, top pages, referrers, device and country, with a retention setting. Counts pages served from the page cache too",
                 "category": "marketing-analytics",
                 "author": {
@@ -99,7 +99,7 @@
                 },
                 "license": "proprietary",
                 "requires": {
-                    "osmium": ">=1.0.0",
+                    "osmium": ">=2.10.0",
                     "php": ">=8.1",
                     "services": []
                 },
@@ -3726,13 +3726,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-shop",
-            "tag": "v0.60.2",
-            "commitSha": "c80aaacb119435294ec3981b899b46d43765146c",
-            "pushedAt": "2026-12-16T11:37:33Z",
+            "tag": "v0.61.0",
+            "commitSha": "c0066c43205dc3521d6916159e56b1a45bcc55de",
+            "pushedAt": "2026-12-23T11:27:06Z",
             "manifest": {
                 "id": "osmium-shop",
                 "name": "Osmium Shop",
-                "version": "0.60.2",
+                "version": "0.61.0",
                 "description": "The shop: catalogue, baskets, checkout, orders, discounts and the admin screens that run them",
                 "category": "shop",
                 "author": {
@@ -3740,7 +3740,7 @@
                 },
                 "license": "proprietary",
                 "requires": {
-                    "osmium": ">=2.7.0",
+                    "osmium": ">=2.10.0",
                     "php": ">=8.1",
                     "services": []
                 },
@@ -4532,13 +4532,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-stock-control",
-            "tag": "v0.9.6",
-            "commitSha": "5fcc69e116b8c849b7f61216afeda6bc465e7517",
-            "pushedAt": "2026-12-12T15:18:55Z",
+            "tag": "v0.10.0",
+            "commitSha": "dc9cc92f0f2cc9777e58cfdcda82ed77a7370782",
+            "pushedAt": "2026-12-23T11:27:14Z",
             "manifest": {
                 "id": "osmium-stock-control",
                 "name": "Osmium Stock Control",
-                "version": "0.9.6",
+                "version": "0.10.0",
                 "description": "Counts stock down when an order is paid, stops customers adding more than is in stock, and treats a kit's parts as stock of their own",
                 "category": "shop",
                 "author": {
@@ -4546,7 +4546,7 @@
                 },
                 "license": "proprietary",
                 "requires": {
-                    "osmium": ">=1.0.0",
+                    "osmium": ">=2.10.0",
                     "php": ">=8.1",
                     "services": [
                         "osmium-shop"
