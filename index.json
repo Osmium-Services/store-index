@@ -5110,13 +5110,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-trade-ordering",
-            "tag": "v0.13.0",
-            "commitSha": "1c8a19e3bcbb3d04b58df06039cfc0f7810fb57e",
-            "pushedAt": "2026-12-12T15:19:08Z",
+            "tag": "v0.14.0",
+            "commitSha": "0c74323ab7ebd29c070d133086ec102e68c51823",
+            "pushedAt": "2026-12-24T12:52:55Z",
             "manifest": {
                 "id": "osmium-trade-ordering",
                 "name": "Trade Ordering",
-                "version": "0.13.0",
+                "version": "0.14.0",
                 "description": "Trade pricing and ordering for trade customers: a discount and payment terms per customer, brands excluded from the discount, and trade orders. Builds on Trade Accounts and the shop.",
                 "category": "business",
                 "author": {
@@ -5150,6 +5150,12 @@
                     ],
                     "trade.category.layout": [
                         "Osmium\\Services\\TradeOrdering\\Models\\TradeCategoryLayout::answer"
+                    ],
+                    "trade.prices": [
+                        "Osmium\\Services\\TradeOrdering\\Models\\TradeBasketHooks::prices"
+                    ],
+                    "trade.basket.add": [
+                        "Osmium\\Services\\TradeOrdering\\Models\\TradeBasketHooks::add"
                     ],
                     "dashboard.widgets": [
                         "Osmium\\Services\\TradeOrdering\\Models\\TradeDashboard::widget"
