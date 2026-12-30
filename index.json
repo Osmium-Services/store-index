@@ -87,7 +87,7 @@
             "repo": "Osmium-Services/osmium-analytics",
             "tag": "v1.3.0",
             "commitSha": "6d599f368c6da8381f162a3aa9d343f250bfa896",
-            "pushedAt": "2026-12-23T11:27:18Z",
+            "pushedAt": "2026-12-30T15:59:33Z",
             "manifest": {
                 "id": "osmium-analytics",
                 "name": "Osmium Analytics",
@@ -997,7 +997,7 @@
             "repo": "Osmium-Services/osmium-featured-products",
             "tag": "v0.3.2",
             "commitSha": "b700d449ad3d32746b89551c2390c3c79eb19205",
-            "pushedAt": "2026-12-12T15:17:20Z",
+            "pushedAt": "2026-12-30T16:01:42Z",
             "manifest": {
                 "id": "osmium-featured-products",
                 "name": "Osmium Featured Products",
@@ -3506,7 +3506,7 @@
             "repo": "Osmium-Services/osmium-search-analytics",
             "tag": "v0.5.2",
             "commitSha": "2f83325e99d640146a6eb8b5d9b562802fa98742",
-            "pushedAt": "2026-12-12T15:18:21Z",
+            "pushedAt": "2026-12-30T17:20:33Z",
             "manifest": {
                 "id": "osmium-search-analytics",
                 "name": "Osmium Search Analytics",
@@ -3661,7 +3661,7 @@
             "repo": "Osmium-Services/osmium-shop",
             "tag": "v0.61.3",
             "commitSha": "ec9ce96d6020cf2e4454b8f6f066a827b8be96a7",
-            "pushedAt": "2026-12-30T15:16:47Z",
+            "pushedAt": "2026-12-30T15:59:31Z",
             "manifest": {
                 "id": "osmium-shop",
                 "name": "Osmium Shop",
