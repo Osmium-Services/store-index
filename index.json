@@ -85,13 +85,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-analytics",
-            "tag": "v1.3.1",
-            "commitSha": "3f0978dffb8952f8d8ab2fc36f12a49832fbbfe8",
-            "pushedAt": "2026-12-30T17:44:20Z",
+            "tag": "v1.4.0",
+            "commitSha": "81275bd8e8160d134d24312000fe034fc305b5dd",
+            "pushedAt": "2027-01-01T21:26:22Z",
             "manifest": {
                 "id": "osmium-analytics",
                 "name": "Osmium Analytics",
-                "version": "1.3.1",
+                "version": "1.4.0",
                 "description": "Cookieless, first-party visitor statistics: visits, top pages, referrers, device and country, with a retention setting. Counts pages served from the page cache too",
                 "category": "marketing-analytics",
                 "author": {
@@ -620,13 +620,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-clarity",
-            "tag": "v1.1.7",
-            "commitSha": "0614c15fadb34ad01de899e124d95babecff442b",
-            "pushedAt": "2026-12-12T15:17:10Z",
+            "tag": "v1.2.0",
+            "commitSha": "319907f4813c76a9bef1e41f9e295a4d26fad3bc",
+            "pushedAt": "2027-01-01T21:26:46Z",
             "manifest": {
                 "id": "clarity",
                 "name": "Microsoft Clarity",
-                "version": "1.1.7",
+                "version": "1.2.0",
                 "description": "Microsoft Clarity heatmaps and session recordings - free, consent-gated, gated on an admin-editable toggle and production-only; requires the Cookie Consent service",
                 "category": "marketing-analytics",
                 "website": "https://clarity.microsoft.com",
@@ -689,7 +689,7 @@
                     ]
                 },
                 "setup": {
-                    "postInstallNote": "Disabled by default. A theme must call ServiceThemeBlocks::render('head', ['site' => $site]) in its <head> template before enabling this does anything visible. Requires Cookie Consent (installed with this service, but disabled by default - enable it too): Clarity gets consent denied until a cookie named osmium_cookie_consent (or window.OsmiumCookieConsent.cookieName) reads 'accepted'. Clarity's own Cookies setting should also be off for no cookies before consent."
+                    "postInstallNote": "Disabled by default. A theme must call ServiceThemeBlocks::render('head', ['site' => $site]) in its <head> template before enabling this does anything visible. Requires Cookie Consent (installed with this service, but disabled by default - enable it too): Clarity gets consent denied until a cookie named cookie_consent (or window.SiteCookieConsent.cookieName) reads 'accepted'. Clarity's own Cookies setting should also be off for no cookies before consent."
                 }
             }
         },
@@ -761,13 +761,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-cookie-consent",
-            "tag": "v1.1.14",
-            "commitSha": "57b66fc96ff42d317f608c57a2925f3ecee481e7",
-            "pushedAt": "2026-12-12T15:17:14Z",
+            "tag": "v1.2.0",
+            "commitSha": "157abf0e57ec21a827c83831b306a80f68434cea",
+            "pushedAt": "2027-01-01T21:26:40Z",
             "manifest": {
                 "id": "cookie-consent",
                 "name": "Osmium Cookie Consent",
-                "version": "1.1.14",
+                "version": "1.2.0",
                 "description": "GDPR-style cookie consent banner and status ribbon, production-only, with an admin-editable cookie name/privacy URL/colors/copy",
                 "category": "security-privacy",
                 "author": {
@@ -1251,13 +1251,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-google-analytics",
-            "tag": "v2.0.11",
-            "commitSha": "1a16a95c5bfe1a07d53c56a6d57f29589edec07c",
-            "pushedAt": "2026-12-12T15:17:29Z",
+            "tag": "v2.1.0",
+            "commitSha": "26e76600194065088cd8512a3a94a98ad316efa9",
+            "pushedAt": "2027-01-01T21:26:50Z",
             "manifest": {
                 "id": "google-analytics",
                 "name": "Google Analytics",
-                "version": "2.0.11",
+                "version": "2.1.0",
                 "description": "Google Tag Manager / GA4 loading with Consent Mode v2, gated on an admin-editable toggle and production-only; requires the Cookie Consent service",
                 "category": "marketing-analytics",
                 "website": "https://marketingplatform.google.com/about/analytics/",
@@ -1423,13 +1423,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-google-maps",
-            "tag": "v1.0.10",
-            "commitSha": "bdbb89d1c1044824b6e9e339478052c754ab17f4",
-            "pushedAt": "2026-12-12T15:17:34Z",
+            "tag": "v1.1.0",
+            "commitSha": "30b63390de8455977d54d3dba84ebb8e517fbd8c",
+            "pushedAt": "2027-01-01T21:26:53Z",
             "manifest": {
                 "id": "google-maps",
                 "name": "Google Maps",
-                "version": "1.0.10",
+                "version": "1.1.0",
                 "description": "Draws a map of pins (clustered, with a fullscreen button) on Google Maps, for a theme to place anywhere - the Google counterpart of Leaflet Maps, taking the same pin list. Needs your own API key (billing account); loads Google only after cookie consent",
                 "category": "content",
                 "website": "https://mapsplatform.google.com",
@@ -1504,7 +1504,7 @@
                     ]
                 },
                 "setup": {
-                    "postInstallNote": "Create a Maps JavaScript API key in Google Cloud (billing account required) and restrict it by HTTP referrer to your site. Paste it on the Google Maps settings page and tick Enabled; Cookie Consent must be enabled too. Add <?php $template['serviceBlock']('google-maps-assets'); ?> once on any page that shows a map, then place a map with <div data-osmium-map='JSON'></div> - the same pin JSON as Leaflet Maps: {\"pins\":[{\"lat\":51.5,\"lng\":-0.12,\"title\":\"Name\",\"text\":\"Details\",\"url\":\"https://...\",\"inactive\":false}],\"height\":\"400px\",\"fullscreen\":true}. Install only one of Leaflet Maps and Google Maps on a site. Google loads only after a visitor accepts cookies (on dev and staging, where there is no banner, it loads at once). Untested against a live Google account."
+                    "postInstallNote": "Create a Maps JavaScript API key in Google Cloud (billing account required) and restrict it by HTTP referrer to your site. Paste it on the Google Maps settings page and tick Enabled; Cookie Consent must be enabled too. Add <?php $template['serviceBlock']('google-maps-assets'); ?> once on any page that shows a map, then place a map with <div data-pin-map='JSON'></div> - the same pin JSON as Leaflet Maps: {\"pins\":[{\"lat\":51.5,\"lng\":-0.12,\"title\":\"Name\",\"text\":\"Details\",\"url\":\"https://...\",\"inactive\":false}],\"height\":\"400px\",\"fullscreen\":true}. Install only one of Leaflet Maps and Google Maps on a site. Google loads only after a visitor accepts cookies (on dev and staging, where there is no banner, it loads at once). Untested against a live Google account."
                 }
             }
         },
@@ -2078,13 +2078,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-leaflet-maps",
-            "tag": "v1.1.4",
-            "commitSha": "23ec29fa4d700f9576e6ee76ecf186175ca0a340",
-            "pushedAt": "2026-11-11T11:36:38Z",
+            "tag": "v1.2.0",
+            "commitSha": "1ac210bbb620a08822a29f3700c056b5c2492c17",
+            "pushedAt": "2027-01-01T21:26:56Z",
             "manifest": {
                 "id": "leaflet-maps",
                 "name": "Leaflet Maps",
-                "version": "1.1.4",
+                "version": "1.2.0",
                 "description": "Draws a map of pins (clustered, with a fullscreen button) from OpenStreetMap tiles using a bundled Leaflet, for a theme to place anywhere - no API key, no cookies",
                 "category": "content",
                 "website": "https://leafletjs.com",
@@ -2112,7 +2112,7 @@
                     ]
                 },
                 "setup": {
-                    "postInstallNote": "Add <?php $template['serviceBlock']('leaflet-maps-assets'); ?> once on any page that shows a map (it loads Leaflet's CSS and JS). Then place a map with <div data-osmium-map='JSON'></div>, where JSON is {\"pins\":[{\"lat\":51.5,\"lng\":-0.12,\"title\":\"Name\",\"text\":\"Details\",\"url\":\"https://...\",\"inactive\":false}],\"height\":\"400px\",\"fullscreen\":true}. title, text, url, inactive, height, fullscreen and consent are optional. Build the JSON with htmlspecialchars(json_encode(...), ENT_QUOTES). Privacy: no cookies are set, but when a map is drawn the visitor's browser fetches tiles from openstreetmap.org, so their IP address reaches OpenStreetMap - name it in your privacy notice. Add \"consent\":true to a map's JSON to hold it back until the visitor accepts cookies (live sites with Cookie Consent; on dev and staging it draws at once)."
+                    "postInstallNote": "Add <?php $template['serviceBlock']('leaflet-maps-assets'); ?> once on any page that shows a map (it loads Leaflet's CSS and JS). Then place a map with <div data-pin-map='JSON'></div>, where JSON is {\"pins\":[{\"lat\":51.5,\"lng\":-0.12,\"title\":\"Name\",\"text\":\"Details\",\"url\":\"https://...\",\"inactive\":false}],\"height\":\"400px\",\"fullscreen\":true}. title, text, url, inactive, height, fullscreen and consent are optional. Build the JSON with htmlspecialchars(json_encode(...), ENT_QUOTES). Privacy: no cookies are set, but when a map is drawn the visitor's browser fetches tiles from openstreetmap.org, so their IP address reaches OpenStreetMap - name it in your privacy notice. Add \"consent\":true to a map's JSON to hold it back until the visitor accepts cookies (live sites with Cookie Consent; on dev and staging it draws at once)."
                 }
             }
         },
@@ -2499,13 +2499,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-meta-pixel",
-            "tag": "v1.2.9",
-            "commitSha": "8b006f95b8918276b2107d7e7d24a78f0ab83274",
-            "pushedAt": "2026-12-12T15:17:58Z",
+            "tag": "v1.3.0",
+            "commitSha": "aa13170b82fdad792a7f97e37cbeb04272a5bccf",
+            "pushedAt": "2027-01-01T21:26:59Z",
             "manifest": {
                 "id": "meta-pixel",
                 "name": "Meta Pixel",
-                "version": "1.2.9",
+                "version": "1.3.0",
                 "description": "Meta (Facebook/Instagram) Pixel PageView plus optional shop events (ViewContent, AddToCart, Purchase) and server-side Purchase, consent-gated, gated on an admin-editable toggle and production-only; requires the Cookie Consent service",
                 "category": "marketing-analytics",
                 "website": "https://www.facebook.com/business/tools/meta-pixel",
@@ -2576,7 +2576,7 @@
                     ]
                 },
                 "setup": {
-                    "postInstallNote": "Disabled by default. A theme must call ServiceThemeBlocks::render('head', ['site' => $site]) in its <head> template before enabling this does anything visible. Requires Cookie Consent (installed with this service, but disabled by default - enable it too): the pixel script is not even fetched from Meta until a cookie named osmium_cookie_consent (or window.OsmiumCookieConsent.cookieName) reads 'accepted'. Shop events and the server Purchase are off until switched on in settings; the theme must output the shop event tags (THEME-CONTRACT.md section 7) and load shop-events.js."
+                    "postInstallNote": "Disabled by default. A theme must call ServiceThemeBlocks::render('head', ['site' => $site]) in its <head> template before enabling this does anything visible. Requires Cookie Consent (installed with this service, but disabled by default - enable it too): the pixel script is not even fetched from Meta until a cookie named cookie_consent (or window.SiteCookieConsent.cookieName) reads 'accepted'. Shop events and the server Purchase are off until switched on in settings; the theme must output the shop event tags (THEME-CONTRACT.md section 7) and load shop-events.js."
                 }
             }
         },
@@ -3659,13 +3659,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-shop",
-            "tag": "v0.63.1",
-            "commitSha": "2503454d124c257373cd199a22f3199d178ecbe1",
-            "pushedAt": "2026-12-31T15:05:44Z",
+            "tag": "v0.64.0",
+            "commitSha": "069ad3471667b8e4ae5b616576e40bd1e4955bf9",
+            "pushedAt": "2027-01-01T21:26:39Z",
             "manifest": {
                 "id": "osmium-shop",
                 "name": "Osmium Shop",
-                "version": "0.63.1",
+                "version": "0.64.0",
                 "description": "The shop: catalogue, baskets, checkout, orders, discounts and the admin screens that run them",
                 "category": "shop",
                 "author": {
@@ -4923,7 +4923,7 @@
             "repo": "Osmium-Services/osmium-trade-downloads",
             "tag": "v0.3.1",
             "commitSha": "e8c1638d1ecb4bf16effe5d92e7941f54df70e4f",
-            "pushedAt": "2026-12-12T15:19:03Z",
+            "pushedAt": "2027-01-01T21:01:28Z",
             "manifest": {
                 "id": "osmium-trade-downloads",
                 "name": "Trade Downloads",
@@ -4982,7 +4982,7 @@
             "repo": "Osmium-Services/osmium-trade-lacrm",
             "tag": "v0.1.2",
             "commitSha": "9eb6fcc1bc7bb5502bade492169c264b62422907",
-            "pushedAt": "2026-12-12T15:19:06Z",
+            "pushedAt": "2027-01-01T21:01:30Z",
             "manifest": {
                 "id": "osmium-trade-lacrm",
                 "name": "Trade LACRM Sync",
@@ -5045,7 +5045,7 @@
             "repo": "Osmium-Services/osmium-trade-ordering",
             "tag": "v0.14.1",
             "commitSha": "e1d94e4b9225d821f502961952fac4cc6259638f",
-            "pushedAt": "2026-12-30T15:16:53Z",
+            "pushedAt": "2027-01-01T21:01:24Z",
             "manifest": {
                 "id": "osmium-trade-ordering",
                 "name": "Trade Ordering",
@@ -5173,13 +5173,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-turnstile",
-            "tag": "v1.2.11",
-            "commitSha": "d3c083d2bb2e2ac2e266f578ac09d29a08680bf5",
-            "pushedAt": "2026-12-12T15:19:10Z",
+            "tag": "v1.3.0",
+            "commitSha": "d97e2468a944cdc3e147faf19831eea50e9772d2",
+            "pushedAt": "2027-01-01T21:27:03Z",
             "manifest": {
                 "id": "turnstile",
                 "name": "Cloudflare Turnstile",
-                "version": "1.2.11",
+                "version": "1.3.0",
                 "description": "Spam protection for forms via Cloudflare Turnstile - free, no DNS dependency, admin-editable site and secret key",
                 "category": "security-privacy",
                 "website": "https://www.cloudflare.com/application-services/products/turnstile/",
