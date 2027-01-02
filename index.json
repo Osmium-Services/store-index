@@ -3683,13 +3683,13 @@
         },
         {
             "repo": "Osmium-Services/osmium-shop",
-            "tag": "v0.64.1",
-            "commitSha": "65b11ef13939dfd41cc2f1aefca0fcfb88f11035",
-            "pushedAt": "2027-01-02T10:36:59Z",
+            "tag": "v0.64.2",
+            "commitSha": "bb6c28909a209a1d08dee5c8866f75c320a23d5b",
+            "pushedAt": "2027-01-02T11:33:54Z",
             "manifest": {
                 "id": "osmium-shop",
                 "name": "Osmium Shop",
-                "version": "0.64.1",
+                "version": "0.64.2",
                 "description": "The shop: catalogue, baskets, checkout, orders, discounts and the admin screens that run them",
                 "category": "shop",
                 "author": {
@@ -5005,8 +5005,8 @@
         {
             "repo": "Osmium-Services/osmium-trade-lacrm",
             "tag": "v0.1.2",
-            "commitSha": "9eb6fcc1bc7bb5502bade492169c264b62422907",
-            "pushedAt": "2027-01-01T21:01:30Z",
+            "commitSha": "08ed1511babb439fb5dbe4f27da0bd7734301844",
+            "pushedAt": "2027-01-02T11:54:36Z",
             "manifest": {
                 "id": "osmium-trade-lacrm",
                 "name": "Trade LACRM Sync",
